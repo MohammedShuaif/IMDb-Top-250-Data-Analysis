@@ -49,9 +49,9 @@ imdb-scarping/
 │   ├── Top_10_Most_Voted.png
 │   ├── Top_10_Highest_Rated.png
 │   └── Top_10_Longest_Movies.png
-│
+├── main.py
 ├── analyze_imdb.py
-├── imdb.com_chart_top.csv
+├── imdb.com_chart_top_.csv
 ├── IMDb_Cleaned.csv
 └── README.md
 ```
