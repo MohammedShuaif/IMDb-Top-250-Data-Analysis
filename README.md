@@ -71,7 +71,12 @@ imdb-scarping/
 - Understanding real-world movie datasets
 
 ## Author
+## Author
+
 Mohammed Shuaif S
-Email:smohammedsuhaif2022@gmail.com
-B.Tech – Artificial Intelligence and Data Science  
+
+Email: smohammedsuhaif2022@gmail.com
+
+B.Tech – Artificial Intelligence and Data Science
+
 V.S.B. Engineering College
